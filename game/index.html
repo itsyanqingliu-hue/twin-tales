@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Tales — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header>
+    <div class="brand">
+      <h1>Twin&nbsp;Tales</h1>
+      <p id="levelLabel">Harbor Morning</p>
+    </div>
+    <div class="hud">
+      <div class="stat"><span class="k">Remaining</span><span class="v" id="remaining">5</span></div>
+      <div class="stat"><span class="k">Found</span><span class="v" id="foundCount">0/5</span></div>
+      <div class="stat"><span class="k">Time</span><span class="v" id="timer">2:30</span></div>
+      <div class="stat"><span class="k">Score</span><span class="v" id="score">0</span></div>
+      <div class="stat"><span class="k">Mistakes</span><span class="v" id="mistakes">0</span></div>
+      <div class="stat combo" id="comboStat"><span class="k">Combo</span><span class="v" id="combo">×1</span></div>
+    </div>
+    <div class="controls">
+      <button id="hintBtn" title="Hint (H)">💡 Hint <span id="hintCount">3</span></button>
+      <button id="zoomBtn" title="Magnifier (Z)">🔍 Zoom</button>
+      <button id="freezeBtn" title="Freeze time 10s (F)">❄ Freeze <span id="freezeCount">1</span></button>
+      <button id="restartBtn" title="Restart level (R)">↻ Restart</button>
+      <button id="soundBtn" title="Toggle sound (M)">Sound on</button>
+    </div>
+  </header>
+
+  <div id="progress" aria-hidden="true"></div>
+
+  <section id="board">
+    <figure>
+      <canvas id="left" width="760" height="570"></canvas>
+      <figcaption>Original</figcaption>
+    </figure>
+    <figure>
+      <canvas id="right" width="760" height="570"></canvas>
+      <figcaption>Twin — spot the changes</figcaption>
+    </figure>
+    <div id="overlay" hidden>
+      <div class="card">
+        <h2 id="overlayTitle">Level complete!</h2>
+        <p id="overlayText"></p>
+        <button id="overlayBtn">Next level →</button>
+      </div>
+    </div>
+  </section>
+
+  <nav id="levelNav" aria-label="Levels"></nav>
+  <p class="help">Click a difference on <b>either</b> picture — chain finds fast to build your <b>combo</b>.
+     Wrong clicks cost 5 seconds. Keys: <b>H</b> hint · <b>Z</b> magnifier · <b>←↑↓→ + Enter</b> aim &amp; guess ·
+     <b>R</b> restart · <b>M</b> mute · <b>1–4</b> level</p>
+</main>
+<script src="scenes.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
