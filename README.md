@@ -42,3 +42,7 @@ everything (art, animation, sound) is generated in code at runtime.
 ## License
 
 MIT — see `LICENSE`. All artwork is drawn in code; no external assets.
+
+[![make.fun · best-spot-the-difference-game-20261216-0400](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/itsyanqingliu-hue/twin-tales/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/itsyanqingliu-hue/twin-tales/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
